@@ -15,5 +15,21 @@
     "createdAt": "2026-11-20T15:55:58.759Z",
     "createdBy": "derek",
     "isHome": false
+  },
+  {
+    "id": "pg-2",
+    "path": "/index",
+    "type": "page",
+    "title": "Home Renovations in Sydney | Home Renovation Masters",
+    "seoTitle": "Home Renovations in Sydney | Home Renovation Masters",
+    "seoDescription": "Home renovations in Sydney by one coordinated trade team: kitchens, bathrooms, painting, plastering, landscaping and more. 50+ years combined experience.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-11-28T14:11:16.160Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-11-28T14:11:16.160Z",
+    "updatedBy": "derek"
   }
 ]
