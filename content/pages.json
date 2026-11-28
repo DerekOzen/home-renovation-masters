@@ -18,7 +18,7 @@
   },
   {
     "id": "pg-2",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "Home Renovations in Sydney | Home Renovation Masters",
     "seoTitle": "Home Renovations in Sydney | Home Renovation Masters",
@@ -26,10 +26,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-28T14:11:16.160Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-28T14:11:16.160Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-28T14:11:30.426Z",
+    "updatedBy": "derek",
+    "isHome": true
   }
 ]
